@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Navigation</title>
+  </head>
+  <body style="margin: 0; text-align: center; background: #e2e8f0">
+    <audio id="kliksound" src="./img/sound.mp3"></audio>
+    <a href="home.html" target="main">Home</a> |
+    <a href="study.html" target="main">MyStudy</a> |
+    <a href="gallery.html" target="main" onclick="playSound()">Gallery</a>
+
+    <script>
+      function playSound() {
+        var sound = document.getElementById("kliksound");
+        sound.play();
+      }
+    </script>
+  </body>
+</html>
